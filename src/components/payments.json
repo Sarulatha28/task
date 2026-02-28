@@ -1,0 +1,103 @@
+{
+  "vendors": [
+    {
+      "id": 1,
+      "name": "VEL HARDWARES",
+      "paymentId": 21800,
+      "source": "MSP (Cash)",
+      "type": "Against",
+      "costType": "Materials",
+      "voucher": "Cash-Feb-114"
+    },
+    {
+      "id": 2,
+      "name": "EVERBEST HOLLOW BLOCK",
+      "paymentId": 21801,
+      "source": "MSP (Bank)",
+      "type": "Against",
+      "costType": "Materials",
+      "voucher": "Bank-Feb-115"
+    },
+    {
+      "id": 3,
+      "name": "EVERGREEN TRADERS",
+      "paymentId": 21802,
+      "source": "CP-Cheque",
+      "type": "Advances",
+      "costType": "Office Expenses (General)",
+      "voucher": "Cheque-Feb-116"
+    },
+    {
+      "id": 4,
+      "name": "EVERPRO ENGINEERING",
+      "paymentId": 21803,
+      "source": "Online Transfers",
+      "type": "Against",
+      "costType": "Plants & Machinery",
+      "voucher": "Online-Feb-117"
+    },
+    {
+      "id": 5,
+      "name": "JEEVAN EARTH MOVERS",
+      "paymentId": 21804,
+      "source": "CP-Cash",
+      "type": "Petty Expenses",
+      "costType": "Other/Miscellaneous",
+      "voucher": "Cash-Feb-118"
+    },
+    {
+      "id": 6,
+      "name": "LOGESWARA (SAMPATH)- GRAVEL",
+      "paymentId": 21805,
+      "source": "MSP (Cash)",
+      "type": "Against",
+      "costType": "Materials",
+      "voucher": "Cash-Feb-119"
+    },
+    {
+      "id": 7,
+      "name": "MSV Water Supply & Earth Movers",
+      "paymentId": 21806,
+      "source": "MSP (Bank)",
+      "type": "Advances",
+      "costType": "Registration",
+      "voucher": "Bank-Feb-120"
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "paymentId": 21800,
+      "date": "2026-02-25",
+      "displayDate": "25/02/2026",
+      "vendor": "VEL HARDWARES",
+      "payment": 5062,
+      "balance": -38141,
+      "source": "MSP (Cash)",
+      "type": "Against",
+      "costType": "Materials",
+      "voucher": "Cash-Feb-114",
+      "paymentMode": "Cash",
+      "chequeDetails": ""
+    },
+    {
+      "id": 2,
+      "paymentId": 21801,
+      "date": "2026-02-25",
+      "displayDate": "25/02/2026",
+      "vendor": "VEL HARDWARES",
+      "payment": 3005,
+      "balance": -41146,
+      "source": "MSP (Cash)",
+      "type": "Against",
+      "costType": "Materials",
+      "voucher": "Cash-Feb-115",
+      "paymentMode": "Cash",
+      "chequeDetails": ""
+    }
+  ],
+  "nextPaymentId": 21807,
+  "openingBalance": -33079,
+  "totalPayments": 33079,
+  "totalBalance": -66158
+}
